@@ -1,0 +1,9 @@
+
+{
+  "name": "Impetus School Network",
+  "description": "A high-performance, professional school website featuring academic excellence, Oxbridge mentorship, and a digital campus experience.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
