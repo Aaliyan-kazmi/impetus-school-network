@@ -1,4 +1,10 @@
 import React from "react"
+import Primary_Foundation from "./assets/Primary-Foundation.jpg"
+
+import Secondary_Foundation from "./assets/Secondary_Foundation.jpg"
+import Upper_Secondary from "./assets/Upper_Secondary.jpg"
+import teacher002 from "./assets/teacher002.jpg"
+import teacher003 from "./assets/teacher003.jpg"
 
 export const BRAND_COLORS = {
   primary: "#002147",
@@ -20,45 +26,45 @@ export const PROGRAMS = [
   {
     id: "primary",
     title: "Primary Foundation",
-    level: "Pre-Primary / Primary",
+    level: "Prep – Class 5",
     description:
-      "A holistic inquiry-based curriculum focusing on early cognitive development and character building.",
-    icon: "🎓",
+      "A holistic, inquiry-based curriculum focusing on early cognitive development, creativity, and character building. Students learn by exploring, asking questions, and engaging in hands-on activities.",
+    image: Primary_Foundation,
   },
   {
     id: "o-levels",
-    title: "Cambridge O-Levels",
-    level: "Secondary",
+    title: "Secondary Foundation",
+    level: "Class 6 – 8",
     description:
-      "Rigorous academic preparation with a wide variety of subject choices aligned with international standards.",
-    icon: "📘",
+      "Structured learning for core subjects with focus on conceptual understanding, critical thinking, and problem-solving skills. Encouraging curiosity and independent learning at every step.",
+    image: Secondary_Foundation,
   },
   {
     id: "a-levels",
-    title: "Cambridge A-Levels",
-    level: "Higher Secondary",
+    title: "Upper Secondary",
+    level: "Class 9 – 10",
     description:
-      "Specialized deep-dives into subjects designed for competitive university entrance globally.",
-    icon: "🔬",
+      "Advanced preparation in core subjects to build strong foundations for higher studies. Emphasis on projects, analytical thinking, and practical application of knowledge.",
+    image: Upper_Secondary,
   },
   {
-    id: "oxbridge",
-    title: "University Admissions",
+    id: "mentorship",
+    title: "Student Support & Guidance",
     level: "Mentorship",
     description:
-      "Direct mentorship for Ivy League and Oxbridge applications, including interview prep and portfolio building.",
-    icon: "🏛️",
+      "Personalized guidance for academic growth, goal setting, and skill development. Teachers and mentors track progress and provide support to help every child succeed.",
+    image: Secondary_Foundation,
   },
 ]
 
 export const FACULTY = [
   {
     id: "1",
-    name: "Dr. Sarah Ahmed",
+    name: "Sarah Ahmed",
     role: "Principal & Academic Lead",
-    qualification: "Ph.D. in Educational Leadership (Oxford)",
+    qualification: "Educational Leadership (Oxford)",
     experience: "15+ Years in International Curricula",
-    image: "https://picsum.photos/seed/sarah/400/400",
+    image: teacher002,
   },
   {
     id: "2",
@@ -66,14 +72,14 @@ export const FACULTY = [
     role: "Senior Math Mentor",
     qualification: "M.Sc. Mathematics (Cambridge)",
     experience: "10+ Years Oxbridge Admissions Specialist",
-    image: "https://picsum.photos/seed/james/400/400",
+    image: teacher003,
   },
   {
     id: "3",
-    name: "Ms. Fatima Khan",
-    role: "Head of Sciences",
-    qualification: "M.Phil. Physics",
-    experience: "12 Years Experience in O/A Level Physics",
-    image: "https://picsum.photos/seed/fatima/400/400",
+    name: "Sarah Ahmed",
+    role: "Principal & Academic Lead",
+    qualification: "Educational Leadership (Oxford)",
+    experience: "15+ Years in International Curricula",
+    image: teacher002,
   },
 ]

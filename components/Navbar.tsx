@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react"
 import { NAV_LINKS } from "../constants"
+import Logo from "../assets/Logo.jpg"
 
 const Navbar: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false)
@@ -15,22 +16,18 @@ const Navbar: React.FC = () => {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
-          ? "bg-white shadow-md py-3"
-          : "bg-[#002147]/90 backdrop-blur-sm text-white py-5"
+      className={`fixed bg-[#002147] top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        isScrolled ? "shadow-md py-3" : "text-white py-3"
       }`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
           {/* Logo */}
-          <div className="flex-shrink-0 flex items-center gap-2">
-            <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center font-bold text-[#002147]">
-              I
-            </div>
-            <span
-              className={`text-xl font-serif font-bold ${isScrolled ? "text-[#002147]" : "text-white"}`}>
-              IMPETUS SCHOOLS
-            </span>
+          <div className="flex items-center">
+            <img
+              src={Logo}
+              alt="Impetus Schools Logo"
+              className="h-[73px] w-auto object-contain"
+            />
           </div>
 
           {/* Desktop Navigation */}
@@ -40,7 +37,7 @@ const Navbar: React.FC = () => {
                 key={link.label}
                 href={link.href}
                 className={`text-sm font-medium tracking-wide transition-colors hover:text-blue-500 ${
-                  isScrolled ? "text-gray-700" : "text-white"
+                  isScrolled ? "text-white" : "text-white"
                 }`}>
                 {link.label.toUpperCase()}
               </a>
